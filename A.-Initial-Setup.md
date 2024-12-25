@@ -9,6 +9,8 @@
    ```
 
 2. **Install Required Tools:**
+TODO: Review instructions
+https://docs.docker.com/engine/install/ubuntu/
    - **Docker and Docker Compose:**
      ```bash
      sudo apt install -y docker.io
