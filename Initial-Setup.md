@@ -133,7 +133,3 @@ Create a pipeline with the same steps as the GitHub Actions workflow.
 ### **5. DNS and Domain Management**
 - Point your domains/subdomains to the server's IP using **A Records**.
 - Update NGINX for routing as shown above.
-
----
-
-Would you like detailed configurations for any of these steps or help setting up one of the pipelines?
