@@ -1,10 +1,11 @@
 1. **Update and Secure the Server:**
    ```bash
    sudo apt update && sudo apt upgrade -y
-   sudo ufw enable
    sudo ufw allow OpenSSH
+   sudo ufw allow 22
    sudo ufw allow 80
    sudo ufw allow 443
+   sudo ufw enable # enable in the end to avoid disrupting your current ssh session
    ```
 
 2. **Install Required Tools:**
